@@ -11,7 +11,7 @@ public class BulletPool : ObjectPool<Bullet>
 
     private void OnHited(Bullet bullet)
     {
-        bullet.Hited += OnHited;
+        bullet.Hited -= OnHited;
 
         PutObject(bullet);
     }
